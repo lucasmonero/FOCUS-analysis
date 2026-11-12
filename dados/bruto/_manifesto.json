@@ -1,7 +1,7 @@
 {
   "focus_ipca_mensal": {
     "fonte": "Olinda OData (mensal / IPCA)",
-    "linhas": 99604,
+    "linhas": 100179,
     "colunas": [
       "indicador",
       "data_pesquisa",
@@ -14,14 +14,14 @@
       "num_respondentes",
       "base_calculo"
     ],
-    "coletado_em": "2026-10-12T20:59:13.020990+00:00",
-    "hash_conteudo": "e7eec48d2c0bad4a",
+    "coletado_em": "2026-11-12T19:37:06.493026+00:00",
+    "hash_conteudo": "b393fc824a180c4e",
     "data_minima": "2006-01-02 00:00:00",
-    "data_maxima": "2026-10-02 00:00:00"
+    "data_maxima": "2026-11-06 00:00:00"
   },
   "focus_selic": {
     "fonte": "Olinda OData (Selic)",
-    "linhas": 65262,
+    "linhas": 65630,
     "colunas": [
       "indicador",
       "data_pesquisa",
@@ -34,14 +34,14 @@
       "num_respondentes",
       "base_calculo"
     ],
-    "coletado_em": "2026-10-12T21:01:57.063391+00:00",
-    "hash_conteudo": "e193cf64779d9cde",
+    "coletado_em": "2026-11-12T19:40:12.448838+00:00",
+    "hash_conteudo": "74f3dbd1d1a75c97",
     "data_minima": "2006-01-02 00:00:00",
-    "data_maxima": "2026-10-02 00:00:00"
+    "data_maxima": "2026-11-06 00:00:00"
   },
   "focus_top5_selic": {
     "fonte": "Olinda OData (Selic Top 5)",
-    "linhas": 65225,
+    "linhas": 65593,
     "colunas": [
       "indicador",
       "data_pesquisa",
@@ -54,70 +54,70 @@
       "minimo",
       "maximo"
     ],
-    "coletado_em": "2026-10-12T21:02:15.774521+00:00",
-    "hash_conteudo": "7759578423ce7c2b",
+    "coletado_em": "2026-11-12T19:40:34.994291+00:00",
+    "hash_conteudo": "6a8e71bc9932b67a",
     "data_minima": "2006-01-02 00:00:00",
-    "data_maxima": "2026-10-02 00:00:00"
+    "data_maxima": "2026-11-06 00:00:00"
   },
   "sgs_ipca_mensal": {
     "fonte": "SGS/BCB (codigo 433)",
-    "linhas": 273,
-    "colunas": [
-      "data",
-      "valor"
-    ],
-    "coletado_em": "2026-10-12T21:02:21.566201+00:00",
-    "hash_conteudo": "8dc2a6fbdd388d00",
-    "data_minima": "2004-01-01 00:00:00",
-    "data_maxima": "2026-09-01 00:00:00"
-  },
-  "sgs_meta_selic": {
-    "fonte": "SGS/BCB (codigo 432)",
-    "linhas": 8321,
-    "colunas": [
-      "data",
-      "valor"
-    ],
-    "coletado_em": "2026-10-12T21:02:24.206268+00:00",
-    "hash_conteudo": "55f0531a05470216",
-    "data_minima": "2004-01-01 00:00:00",
-    "data_maxima": "2026-10-12 00:00:00"
-  },
-  "sgs_selic_acum_mes_anualizada": {
-    "fonte": "SGS/BCB (codigo 4189)",
     "linhas": 274,
     "colunas": [
       "data",
       "valor"
     ],
-    "coletado_em": "2026-10-12T21:02:45.790699+00:00",
-    "hash_conteudo": "ebcf4d93b87e19e5",
+    "coletado_em": "2026-11-12T19:40:37.360602+00:00",
+    "hash_conteudo": "21c2ee1a0ec73dd4",
     "data_minima": "2004-01-01 00:00:00",
     "data_maxima": "2026-10-01 00:00:00"
   },
-  "sgs_ibcbr": {
-    "fonte": "SGS/BCB (codigo 24364)",
-    "linhas": 271,
+  "sgs_meta_selic": {
+    "fonte": "SGS/BCB (codigo 432)",
+    "linhas": 8352,
     "colunas": [
       "data",
       "valor"
     ],
-    "coletado_em": "2026-10-12T21:02:48.104320+00:00",
-    "hash_conteudo": "7c0d830b9f29da27",
+    "coletado_em": "2026-11-12T19:41:03.420133+00:00",
+    "hash_conteudo": "d678d3559fb8937d",
     "data_minima": "2004-01-01 00:00:00",
-    "data_maxima": "2026-07-01 00:00:00"
+    "data_maxima": "2026-11-12 00:00:00"
+  },
+  "sgs_selic_acum_mes_anualizada": {
+    "fonte": "SGS/BCB (codigo 4189)",
+    "linhas": 275,
+    "colunas": [
+      "data",
+      "valor"
+    ],
+    "coletado_em": "2026-11-12T19:41:04.603764+00:00",
+    "hash_conteudo": "43bc07c5aef0d847",
+    "data_minima": "2004-01-01 00:00:00",
+    "data_maxima": "2026-11-01 00:00:00"
+  },
+  "sgs_ibcbr": {
+    "fonte": "SGS/BCB (codigo 24364)",
+    "linhas": 272,
+    "colunas": [
+      "data",
+      "valor"
+    ],
+    "coletado_em": "2026-11-12T19:41:07.251565+00:00",
+    "hash_conteudo": "552e58e7486ccac1",
+    "data_minima": "2004-01-01 00:00:00",
+    "data_maxima": "2026-08-01 00:00:00"
   },
   "sgs_icbr": {
     "fonte": "SGS/BCB (codigo 27574)",
-    "linhas": 273,
+    "linhas": 274,
     "colunas": [
       "data",
       "valor"
     ],
-    "coletado_em": "2026-10-12T21:02:54.901058+00:00",
-    "hash_conteudo": "dfba7225e43b365e",
+    "coletado_em": "2026-11-12T19:41:09.725778+00:00",
+    "hash_conteudo": "98787116f82f943b",
     "data_minima": "2004-01-01 00:00:00",
-    "data_maxima": "2026-09-01 00:00:00"
+    "data_maxima": "2026-10-01 00:00:00"
   },
   "sgs_meta_inflacao": {
     "fonte": "SGS/BCB (codigo 13521)",
@@ -126,38 +126,38 @@
       "data",
       "valor"
     ],
-    "coletado_em": "2026-10-12T21:02:56.993638+00:00",
+    "coletado_em": "2026-11-12T19:41:11.249556+00:00",
     "hash_conteudo": "54e31a150fe3a75f",
     "data_minima": "2004-01-01 00:00:00",
     "data_maxima": "2026-01-01 00:00:00"
   },
   "mercado_usdbrl": {
     "fonte": "yfinance (USDBRL=X)",
-    "linhas": 5514,
+    "linhas": 5537,
     "colunas": [
       "data",
       "fechamento"
     ],
-    "coletado_em": "2026-10-12T21:03:05.940130+00:00",
-    "hash_conteudo": "4150474aca02eff0",
+    "coletado_em": "2026-11-12T19:41:17.335971+00:00",
+    "hash_conteudo": "1be8b3acdc23cbbd",
     "data_minima": "2003-12-01 00:00:00",
-    "data_maxima": "2026-10-13 00:00:00"
+    "data_maxima": "2026-11-12 00:00:00"
   },
   "mercado_tnx": {
     "fonte": "yfinance (^TNX)",
-    "linhas": 5976,
+    "linhas": 5999,
     "colunas": [
       "data",
       "fechamento"
     ],
-    "coletado_em": "2026-10-12T21:03:06.251140+00:00",
-    "hash_conteudo": "1ad9b5bb1073f655",
+    "coletado_em": "2026-11-12T19:41:17.677179+00:00",
+    "hash_conteudo": "733a479bfd90ff30",
     "data_minima": "2003-01-02 00:00:00",
-    "data_maxima": "2026-10-12 00:00:00"
+    "data_maxima": "2026-11-12 00:00:00"
   },
   "focus_ipca_top5_mensal": {
     "fonte": "Olinda OData (top5 mensal / IPCA)",
-    "linhas": 98815,
+    "linhas": 99390,
     "colunas": [
       "indicador",
       "data_pesquisa",
@@ -169,14 +169,14 @@
       "minimo",
       "maximo"
     ],
-    "coletado_em": "2026-10-12T20:59:46.112652+00:00",
-    "hash_conteudo": "2b12ffffbc6a7a17",
+    "coletado_em": "2026-11-12T19:37:41.157901+00:00",
+    "hash_conteudo": "e0786f3b63148ea3",
     "data_minima": "2006-01-02 00:00:00",
-    "data_maxima": "2026-10-02 00:00:00"
+    "data_maxima": "2026-11-06 00:00:00"
   },
   "focus_cambio_mensal": {
     "fonte": "Olinda OData (mensal / Câmbio)",
-    "linhas": 98161,
+    "linhas": 98713,
     "colunas": [
       "indicador",
       "data_pesquisa",
@@ -189,10 +189,10 @@
       "num_respondentes",
       "base_calculo"
     ],
-    "coletado_em": "2026-10-12T21:00:06.519097+00:00",
-    "hash_conteudo": "aaa2a43f456c3b1d",
+    "coletado_em": "2026-11-12T19:38:03.318854+00:00",
+    "hash_conteudo": "1a7a64f0e34bda11",
     "data_minima": "2006-01-02 00:00:00",
-    "data_maxima": "2026-10-02 00:00:00"
+    "data_maxima": "2026-11-06 00:00:00"
   },
   "focus_cambio_top5_mensal": {
     "fonte": "Olinda OData (top5 mensal / Câmbio)",
@@ -208,14 +208,14 @@
       "minimo",
       "maximo"
     ],
-    "coletado_em": "2026-10-12T21:00:38.336461+00:00",
+    "coletado_em": "2026-11-12T19:38:44.376694+00:00",
     "hash_conteudo": "8422c5a5f98ff1a8",
     "data_minima": "2006-01-02 00:00:00",
     "data_maxima": "2022-02-08 00:00:00"
   },
   "focus_igpm_mensal": {
     "fonte": "Olinda OData (mensal / IGP-M)",
-    "linhas": 89527,
+    "linhas": 89941,
     "colunas": [
       "indicador",
       "data_pesquisa",
@@ -228,10 +228,10 @@
       "num_respondentes",
       "base_calculo"
     ],
-    "coletado_em": "2026-10-12T21:00:53.281747+00:00",
-    "hash_conteudo": "a39f099938ccfb80",
+    "coletado_em": "2026-11-12T19:39:03.094118+00:00",
+    "hash_conteudo": "76e5bfae27a784f2",
     "data_minima": "2006-01-02 00:00:00",
-    "data_maxima": "2026-10-02 00:00:00"
+    "data_maxima": "2026-11-06 00:00:00"
   },
   "focus_igpm_top5_mensal": {
     "fonte": "Olinda OData (top5 mensal / IGP-M)",
@@ -247,14 +247,14 @@
       "minimo",
       "maximo"
     ],
-    "coletado_em": "2026-10-12T21:01:22.820330+00:00",
+    "coletado_em": "2026-11-12T19:39:31.983446+00:00",
     "hash_conteudo": "62ceaa9a1d0518fb",
     "data_minima": "2006-01-02 00:00:00",
     "data_maxima": "2022-02-08 00:00:00"
   },
   "focus_desocupacao_mensal": {
     "fonte": "Olinda OData (mensal / Taxa de desocupação)",
-    "linhas": 22842,
+    "linhas": 23256,
     "colunas": [
       "indicador",
       "data_pesquisa",
@@ -267,10 +267,10 @@
       "num_respondentes",
       "base_calculo"
     ],
-    "coletado_em": "2026-10-12T21:01:34.300002+00:00",
-    "hash_conteudo": "cd3b8299331bb83c",
+    "coletado_em": "2026-11-12T19:39:44.607857+00:00",
+    "hash_conteudo": "1020f3e9625e6952",
     "data_minima": "2021-09-14 00:00:00",
-    "data_maxima": "2026-10-02 00:00:00"
+    "data_maxima": "2026-11-06 00:00:00"
   },
   "focus_desocupacao_top5_mensal": {
     "fonte": "Olinda OData (top5 mensal / Taxa de desocupação)",
@@ -286,43 +286,43 @@
       "minimo",
       "maximo"
     ],
-    "coletado_em": "2026-10-12T21:01:43.786387+00:00",
+    "coletado_em": "2026-11-12T19:39:54.478563+00:00",
     "hash_conteudo": null
   },
   "sgs_igpm": {
     "fonte": "SGS/BCB (codigo 189)",
-    "linhas": 273,
+    "linhas": 274,
     "colunas": [
       "data",
       "valor"
     ],
-    "coletado_em": "2026-10-12T21:02:59.621754+00:00",
-    "hash_conteudo": "a63a6bd11b85115a",
+    "coletado_em": "2026-11-12T19:41:13.284742+00:00",
+    "hash_conteudo": "6c22e4a31da50493",
     "data_minima": "2004-01-01 00:00:00",
-    "data_maxima": "2026-09-01 00:00:00"
+    "data_maxima": "2026-10-01 00:00:00"
   },
   "sgs_cambio": {
     "fonte": "SGS/BCB (codigo 3698)",
-    "linhas": 273,
+    "linhas": 274,
     "colunas": [
       "data",
       "valor"
     ],
-    "coletado_em": "2026-10-12T21:03:02.704325+00:00",
-    "hash_conteudo": "8025ada5f2f388e6",
+    "coletado_em": "2026-11-12T19:41:14.661248+00:00",
+    "hash_conteudo": "4e5baa68b71fc0b5",
     "data_minima": "2004-01-01 00:00:00",
-    "data_maxima": "2026-09-01 00:00:00"
+    "data_maxima": "2026-10-01 00:00:00"
   },
   "sgs_desocupacao": {
     "fonte": "SGS/BCB (codigo 24369)",
-    "linhas": 174,
+    "linhas": 175,
     "colunas": [
       "data",
       "valor"
     ],
-    "coletado_em": "2026-10-12T21:03:05.180496+00:00",
-    "hash_conteudo": "de1c2688781808ce",
+    "coletado_em": "2026-11-12T19:41:16.341401+00:00",
+    "hash_conteudo": "b71008bf6a658f56",
     "data_minima": "2012-03-01 00:00:00",
-    "data_maxima": "2026-08-01 00:00:00"
+    "data_maxima": "2026-09-01 00:00:00"
   }
 }

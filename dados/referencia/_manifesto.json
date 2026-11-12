@@ -1,7 +1,7 @@
 {
   "calendario_copom": {
     "fonte": "https://www.bcb.gov.br/api/servico/sitebcb/historicotaxasjuros",
-    "linhas": 166,
+    "linhas": 167,
     "colunas": [
       "rotulo_reuniao",
       "numero_reuniao",
@@ -11,9 +11,9 @@
       "ano",
       "rank_no_ano"
     ],
-    "coletado_em": "2026-10-12T20:58:46.680752+00:00",
-    "hash_conteudo": "c9a25d363156ed40",
+    "coletado_em": "2026-11-12T19:36:40.874759+00:00",
+    "hash_conteudo": "8ba0caba1405f251",
     "data_minima": "2006-01-18 00:00:00",
-    "data_maxima": "2026-09-16 00:00:00"
+    "data_maxima": "2026-11-04 00:00:00"
   }
 }
